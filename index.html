@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tshering Uden 💖</title>
+
+<style>
+body{
+  margin:0;
+  font-family: 'Comic Sans MS', cursive;
+  text-align:center;
+  background: linear-gradient(135deg,#ff9ecb,#ffcce6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+  max-width:350px;
+}
+
+h1{
+  color:#d63384;
+}
+
+button{
+  padding:12px 25px;
+  font-size:18px;
+  border:none;
+  border-radius:25px;
+  margin:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.yes{
+  background:#28a745;
+  color:white;
+}
+
+.no{
+  background:#dc3545;
+  color:white;
+}
+
+.message{
+  margin-top:20px;
+  font-size:18px;
+  color:#c2185b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="main">
+  <h1>Tshering Uden 💕</h1>
+  <p>Can you be my Valentine? 🥺💖</p>
+  <div style="font-size:60px;">🐻💗✨</div>
+  <button class="yes" onclick="yesClick()">YES 💖</button>
+  <button class="no" onclick="noClick()">NO 😢</button>
+</div>
+
+<script>
+
+function noClick(){
+  document.getElementById("main").innerHTML = `
+  <h1>Pls say yes 🥺💔</h1>
+  <div style="font-size:70px;">🐻😭💔</div>
+  <div class="message">
+  This little bear is crying...  
+  My heart would be sad without you 💧  
+  Please don’t break it 🥺
+  </div>
+  <br>
+  <button class="yes" onclick="yesClick()">Okay fine... YES 💖</button>
+  `;
+}
+
+function yesClick(){
+  document.getElementById("main").innerHTML = `
+  <h1>YAYYYY 💖🥰</h1>
+  <div style="font-size:70px;">🐻🎉💞</div>
+  <div class="message">
+  You just made my world brighter ✨  
+  From today and always, I choose you.  
+  Your smile, your laugh, your everything.  
+  Happy Valentine’s Day my love ❤️🌹
+  </div>
+  `;
+}
+
+</script>
+
+</body>
+</html>
